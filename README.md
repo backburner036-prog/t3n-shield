@@ -84,3 +84,5 @@ diverifikasi untuk setiap aksi agen.
 - Repo target: GitHub `backburner036-prog` (dibuat saat P1, oleh koordinator/IDR).
 
 Docs: [Architecture](docs/ARCHITECTURE.md) · [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
+**Docs:** [Development guide](docs/DEVELOPMENT.md)
