@@ -82,3 +82,5 @@ diverifikasi untuk setiap aksi agen.
 - Gratis + tanpa KYC saja. Jangan daftar akun berbayar, jangan isi dokumen identitas.
 - Secret tidak pernah ditempel ke chat/laporan/log/repo.
 - Repo target: GitHub `backburner036-prog` (dibuat saat P1, oleh koordinator/IDR).
+
+Docs: [Architecture](docs/ARCHITECTURE.md) · [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
