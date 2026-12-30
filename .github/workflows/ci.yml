@@ -12,3 +12,5 @@ jobs:
           test -s contracts/pii-shield/Cargo.toml
           test -s src/gateway.ts
           python3 -c "import json; json.load(open('package.json')); json.load(open('tsconfig.json'))"
+      - name: Repository smoke check
+        run: python3 tests/smoke.py
