@@ -1,5 +1,8 @@
 # T3N Shield — PII-Redacting Delegated Agent Gateway
 
+**Docs:** [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
+
 **Terminal 3 Build+Scale Agent Micro Grant (DoraHacks) — lane build Watch-T3**
 **Deadline submit: Kam 24 Des 2026, 15:59 UTC (22:59 WIB) | Status lane: VERIFIKASI + FONDASI (bukan submit hari ini)**
 
